@@ -128,7 +128,7 @@ sup { color: var(--accent); font: 650 .65em/0 var(--sans); position: relative; t
 .hero-actions a > * { grid-area: 1 / 1; }
 .hero-actions img { width: 100%; height: auto; border-radius: inherit; }
 @media (hover: hover) {
-  .hero-actions a:hover img { filter: brightness(1.1); box-shadow: 0 2px 7px rgb(76 43 118 / 22%); }
+  .hero-actions a:hover img { box-shadow: 0 0 0 2px var(--panel), 0 0 0 3px var(--strong-line); }
 }
 @media (forced-colors: active) {
   .hero-actions img { display: none; }
