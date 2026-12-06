@@ -2,7 +2,7 @@
 
 Project website for *Aligning Physical Reasoning and Video Generation via Coupled Reinforcement Learning*. It hosts the video gallery, synchronized comparisons and benchmark results.
 
-[Paper](https://arxiv.org/abs/2611.36916) · [Model](https://huggingface.co/collections/SJTU-DENG-Lab/codance) · [Code](https://github.com/AlexHu-1215/CoDance) · [Page](https://alexhu-1215.github.io/CoDance-Page/)
+[Paper](https://arxiv.org/abs/2611.36916) · [Model](https://huggingface.co/collections/SJTU-DENG-Lab/codance) · [Code](https://github.com/SJTU-DENG-Lab/CoDance) · [Page](https://alexhu-1215.github.io/CoDance-Page/)
 
 ## Local preview
 
