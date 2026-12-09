@@ -1,9 +1,3 @@
 # CoDance project page
 
-Project website for *Aligning Physical Reasoning and Video Generation via Coupled Reinforcement Learning*. It hosts the video gallery, synchronized comparisons and benchmark results.
-
-[Paper](https://arxiv.org/abs/2611.36916) · [Model](https://huggingface.co/collections/SJTU-DENG-Lab/codance) · [Code](https://github.com/SJTU-DENG-Lab/CoDance) · [Page](https://alexhu-1215.github.io/CoDance-Page/)
-
-## Local preview
-
-Run `python3 -m http.server 8000` from this directory and open `http://localhost:8000/`. GitHub Pages publishes the root of the `main` branch.
+The project website for *Aligning Physical Reasoning and Video Generation via Coupled Reinforcement Learning* now lives at [SJTU DENG Lab's CoDance project page](https://sjtu-deng-lab.github.io/CoDance/). Its source is on the [CoDance repository's `gh-pages` branch](https://github.com/SJTU-DENG-Lab/CoDance/tree/gh-pages). This repository redirects visitors to the new address.
